@@ -2,7 +2,7 @@
 
 Use this worksheet to turn an inventory into decisions and traceable changes. The example is fictional; it is not a customer project or a test result. Do not include personal or confidential information in a sample shared publicly.
 
-**Companions:** [Page-level inventory template](page-inventory-template.md) — track supplied pages, review coverage, and links to individual findings. [Scope and handoff brief](scope-and-handoff.md) — possible stand-alone deliverables, boundaries and completion checks. [Fictional decision log example](decision-log-example.md) — proposed actions and pending approvals.
+**Companions:** [Page-level inventory template](page-inventory-template.md) — track supplied pages, review coverage, and links to individual findings. [Scope and handoff brief](scope-and-handoff.md) — possible stand-alone deliverables, boundaries and completion checks. [Fictional decision log example](decision-log-example.md) — proposed actions and pending approvals. [Review and handoff checklist](review-checklist.md) — review steps, decision safeguards and handoff checks.
 
 ## 1. Set the boundary
 
