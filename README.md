@@ -2,6 +2,8 @@
 
 Use this worksheet to turn an inventory into decisions and traceable changes. The example is fictional; it is not a customer project or a test result. Do not include personal or confidential information in a sample shared publicly.
 
+**Companion:** [Page-level inventory template](page-inventory-template.md) — track supplied pages, review coverage, and links to individual findings.
+
 ## 1. Set the boundary
 
 - Project / owner: [ ]  Review date: [ ]  Reviewer: [ ]
